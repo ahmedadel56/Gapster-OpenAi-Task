@@ -17,7 +17,8 @@ This is the backend of the Raw Todos to Structured Action Plan application.
     ```
 2.  Create a `.env` file and add your OpenAI API key:
     ```
-    OPENAI_API_KEY=your_openai_api_key
+    AI_API_KEY=your_openai_api_key
+    OPENAI_MODEL=gpt-5
     ```
 3.  Start the server:
     ```

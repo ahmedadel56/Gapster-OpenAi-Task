@@ -16,7 +16,7 @@ export class AppError extends Error {
 export class ErrorFactory {
   /**
    * Creates a bad request error (400)
-   * @param message 
+   * @param message
    * @returns AppError with status code 400
    */
   static badRequest(message: string = 'Bad Request'): AppError {
@@ -25,7 +25,7 @@ export class ErrorFactory {
 
   /**
    * Creates an unauthorized error (401)
-   * @param message 
+   * @param message
    * @returns AppError with status code 401
    */
   static unauthorized(message: string = 'Unauthorized'): AppError {
@@ -34,7 +34,7 @@ export class ErrorFactory {
 
   /**
    * Creates a payment required error (402)
-   * @param message 
+   * @param message
    * @returns AppError with status code 402
    */
   static paymentRequired(message: string = 'Payment Required'): AppError {
@@ -43,7 +43,7 @@ export class ErrorFactory {
 
   /**
    * Creates a forbidden error (403)
-   * @param message 
+   * @param message
    * @returns AppError with status code 403
    */
   static forbidden(message: string = 'Forbidden'): AppError {
@@ -52,7 +52,7 @@ export class ErrorFactory {
 
   /**
    * Creates a not found error (404)
-   * @param message 
+   * @param message
    * @returns AppError with status code 404
    */
   static notFound(message: string = 'Not Found'): AppError {
@@ -61,7 +61,7 @@ export class ErrorFactory {
 
   /**
    * Creates a method not allowed error (405)
-   * @param message 
+   * @param message
    * @returns AppError with status code 405
    */
   static methodNotAllowed(message: string = 'Method Not Allowed'): AppError {
@@ -70,7 +70,7 @@ export class ErrorFactory {
 
   /**
    * Creates a not acceptable error (406)
-   * @param message 
+   * @param message
    * @returns AppError with status code 406
    */
   static notAcceptable(message: string = 'Not Acceptable'): AppError {
@@ -79,7 +79,7 @@ export class ErrorFactory {
 
   /**
    * Creates a proxy authentication required error (407)
-   * @param message 
+   * @param message
    * @returns AppError with status code 407
    */
   static proxyAuthRequired(message: string = 'Proxy Authentication Required'): AppError {
@@ -88,7 +88,7 @@ export class ErrorFactory {
 
   /**
    * Creates a request timeout error (408)
-   * @param message 
+   * @param message
    * @returns AppError with status code 408
    */
   static requestTimeout(message: string = 'Request Timeout'): AppError {
@@ -97,7 +97,7 @@ export class ErrorFactory {
 
   /**
    * Creates a conflict error (409)
-   * @param message 
+   * @param message
    * @returns AppError with status code 409
    */
   static conflict(message: string = 'Conflict'): AppError {
@@ -106,7 +106,7 @@ export class ErrorFactory {
 
   /**
    * Creates a gone error (410)
-   * @param message 
+   * @param message
    * @returns AppError with status code 410
    */
   static gone(message: string = 'Gone'): AppError {
@@ -115,7 +115,7 @@ export class ErrorFactory {
 
   /**
    * Creates a length required error (411)
-   * @param message 
+   * @param message
    * @returns AppError with status code 411
    */
   static lengthRequired(message: string = 'Length Required'): AppError {
@@ -124,7 +124,7 @@ export class ErrorFactory {
 
   /**
    * Creates a precondition failed error (412)
-   * @param message 
+   * @param message
    * @returns AppError with status code 412
    */
   static preconditionFailed(message: string = 'Precondition Failed'): AppError {
@@ -133,7 +133,7 @@ export class ErrorFactory {
 
   /**
    * Creates a payload too large error (413)
-   * @param message 
+   * @param message
    * @returns AppError with status code 413
    */
   static payloadTooLarge(message: string = 'Payload Too Large'): AppError {
@@ -142,7 +142,7 @@ export class ErrorFactory {
 
   /**
    * Creates a URI too long error (414)
-   * @param message 
+   * @param message
    * @returns AppError with status code 414
    */
   static uriTooLong(message: string = 'URI Too Long'): AppError {
@@ -151,7 +151,7 @@ export class ErrorFactory {
 
   /**
    * Creates an unsupported media type error (415)
-   * @param message 
+   * @param message
    * @returns AppError with status code 415
    */
   static unsupportedMediaType(message: string = 'Unsupported Media Type'): AppError {
@@ -160,7 +160,7 @@ export class ErrorFactory {
 
   /**
    * Creates a range not satisfiable error (416)
-   * @param message 
+   * @param message
    * @returns AppError with status code 416
    */
   static rangeNotSatisfiable(message: string = 'Range Not Satisfiable'): AppError {
@@ -169,7 +169,7 @@ export class ErrorFactory {
 
   /**
    * Creates an expectation failed error (417)
-   * @param message 
+   * @param message
    * @returns AppError with status code 417
    */
   static expectationFailed(message: string = 'Expectation Failed'): AppError {
@@ -178,7 +178,7 @@ export class ErrorFactory {
 
   /**
    * Creates an I'm a teapot error (418)
-   * @param message 
+   * @param message
    * @returns AppError with status code 418
    */
   static imATeapot(message: string = "I'm a teapot"): AppError {
@@ -187,7 +187,7 @@ export class ErrorFactory {
 
   /**
    * Creates a misdirected request error (421)
-   * @param message 
+   * @param message
    * @returns AppError with status code 421
    */
   static misdirectedRequest(message: string = 'Misdirected Request'): AppError {
@@ -196,7 +196,7 @@ export class ErrorFactory {
 
   /**
    * Creates an unprocessable entity error (422)
-   * @param message 
+   * @param message
    * @returns AppError with status code 422
    */
   static unprocessableEntity(message: string = 'Unprocessable Entity'): AppError {
@@ -205,7 +205,7 @@ export class ErrorFactory {
 
   /**
    * Creates a locked error (423)
-   * @param message 
+   * @param message
    * @returns AppError with status code 423
    */
   static locked(message: string = 'Locked'): AppError {
@@ -214,7 +214,7 @@ export class ErrorFactory {
 
   /**
    * Creates a failed dependency error (424)
-   * @param message 
+   * @param message
    * @returns AppError with status code 424
    */
   static failedDependency(message: string = 'Failed Dependency'): AppError {
@@ -223,7 +223,7 @@ export class ErrorFactory {
 
   /**
    * Creates a too early error (425)
-   * @param message 
+   * @param message
    * @returns AppError with status code 425
    */
   static tooEarly(message: string = 'Too Early'): AppError {
@@ -232,7 +232,7 @@ export class ErrorFactory {
 
   /**
    * Creates an upgrade required error (426)
-   * @param message 
+   * @param message
    * @returns AppError with status code 426
    */
   static upgradeRequired(message: string = 'Upgrade Required'): AppError {
@@ -241,7 +241,7 @@ export class ErrorFactory {
 
   /**
    * Creates a precondition required error (428)
-   * @param message 
+   * @param message
    * @returns AppError with status code 428
    */
   static preconditionRequired(message: string = 'Precondition Required'): AppError {
@@ -250,7 +250,7 @@ export class ErrorFactory {
 
   /**
    * Creates a too many requests error (429)
-   * @param message 
+   * @param message
    * @returns AppError with status code 429
    */
   static tooManyRequests(message: string = 'Too Many Requests'): AppError {
@@ -259,7 +259,7 @@ export class ErrorFactory {
 
   /**
    * Creates a request header fields too large error (431)
-   * @param message 
+   * @param message
    * @returns AppError with status code 431
    */
   static requestHeaderFieldsTooLarge(
@@ -270,7 +270,7 @@ export class ErrorFactory {
 
   /**
    * Creates an unavailable for legal reasons error (451)
-   * @param message 
+   * @param message
    * @returns AppError with status code 451
    */
   static unavailableForLegalReasons(message: string = 'Unavailable For Legal Reasons'): AppError {
@@ -279,7 +279,7 @@ export class ErrorFactory {
 
   /**
    * Creates an internal server error (500)
-   * @param message 
+   * @param message
    * @returns AppError with status code 500
    */
   static internal(message: string = 'Internal Server Error'): AppError {
@@ -288,7 +288,7 @@ export class ErrorFactory {
 
   /**
    * Creates a not implemented error (501)
-   * @param message 
+   * @param message
    * @returns AppError with status code 501
    */
   static notImplemented(message: string = 'Not Implemented'): AppError {
@@ -297,7 +297,7 @@ export class ErrorFactory {
 
   /**
    * Creates a bad gateway error (502)
-   * @param message 
+   * @param message
    * @returns AppError with status code 502
    */
   static badGateway(message: string = 'Bad Gateway'): AppError {
@@ -306,7 +306,7 @@ export class ErrorFactory {
 
   /**
    * Creates a service unavailable error (503)
-   * @param message 
+   * @param message
    * @returns AppError with status code 503
    */
   static serviceUnavailable(message: string = 'Service Unavailable'): AppError {
@@ -315,7 +315,7 @@ export class ErrorFactory {
 
   /**
    * Creates a gateway timeout error (504)
-   * @param message 
+   * @param message
    * @returns AppError with status code 504
    */
   static gatewayTimeout(message: string = 'Gateway Timeout'): AppError {
@@ -324,7 +324,7 @@ export class ErrorFactory {
 
   /**
    * Creates an HTTP version not supported error (505)
-   * @param message 
+   * @param message
    * @returns AppError with status code 505
    */
   static httpVersionNotSupported(message: string = 'HTTP Version Not Supported'): AppError {
@@ -333,7 +333,7 @@ export class ErrorFactory {
 
   /**
    * Creates a variant also negotiates error (506)
-   * @param message 
+   * @param message
    * @returns AppError with status code 506
    */
   static variantAlsoNegotiates(message: string = 'Variant Also Negotiates'): AppError {
@@ -342,7 +342,7 @@ export class ErrorFactory {
 
   /**
    * Creates an insufficient storage error (507)
-   * @param message 
+   * @param message
    * @returns AppError with status code 507
    */
   static insufficientStorage(message: string = 'Insufficient Storage'): AppError {
@@ -351,7 +351,7 @@ export class ErrorFactory {
 
   /**
    * Creates a loop detected error (508)
-   * @param message 
+   * @param message
    * @returns AppError with status code 508
    */
   static loopDetected(message: string = 'Loop Detected'): AppError {
@@ -360,7 +360,7 @@ export class ErrorFactory {
 
   /**
    * Creates a not extended error (510)
-   * @param message 
+   * @param message
    * @returns AppError with status code 510
    */
   static notExtended(message: string = 'Not Extended'): AppError {
@@ -369,7 +369,7 @@ export class ErrorFactory {
 
   /**
    * Creates a network authentication required error (511)
-   * @param message 
+   * @param message
    * @returns AppError with status code 511
    */
   static networkAuthenticationRequired(
@@ -378,4 +378,3 @@ export class ErrorFactory {
     return new AppError(511, message);
   }
 }
-

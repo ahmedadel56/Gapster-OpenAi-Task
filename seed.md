@@ -10,7 +10,7 @@ This document provides instructions on how to run the application.
     ```
 2.  Create a `.env` file in the `backend` directory and add your OpenAI API key:
     ```
-    OPENAI_API_KEY=your_openai_api_key
+    AI_API_KEY=your_openai_api_key
     ```
 3.  Install the dependencies:
     ```
