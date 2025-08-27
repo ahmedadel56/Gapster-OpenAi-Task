@@ -4,6 +4,12 @@ if (typeof globalThis.Blob === 'undefined') {
   (globalThis as any).Blob = Blob;
 }
 
+class FakeFormData {
+  constructor() {}
+  append(key: string, value: any) {}
+}
+(globalThis as any).FormData = FakeFormData;
+
 import fetch, { Headers, Request, Response } from 'node-fetch';
 
 if (!globalThis.fetch) {
