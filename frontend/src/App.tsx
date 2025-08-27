@@ -1,34 +1,24 @@
 import React, { useState } from 'react';
-import { apiPost, handleApiError } from './utils/api';
+import { getTodos, handleApiError } from './utils/api';
 import { AppError } from './utils/errorFactory';
+import { Todo } from './types';
 import './App.css';
-
-interface Todo {
-  title: string;
-  description: string;
-  priority: 'high' | 'medium' | 'low';
-  tags: string[];
-  due_date: string | null;
-  estimate_minutes: number | null;
-  blocked_by: string[];
-  resources: string[];
-}
 
 function App() {
   const [rawTodos, setRawTodos] = useState('');
   const [structuredTodos, setStructuredTodos] = useState<Todo[] | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<AppError | null>(null);
   const [loading, setLoading] = useState(false);
 
   const handleSubmit = async () => {
     try {
       setLoading(true);
       setError(null);
-      const response = await apiPost<Todo[]>('/todos', { rawTodos });
-      setStructuredTodos(response);
+      const response = await getTodos(rawTodos);
+      setStructuredTodos(response as Todo[]);
     } catch (err) {
-      const appError: AppError = err instanceof AppError ? err : handleApiError(err);
-      setError(appError.message);
+      const appError: AppError = err instanceof AppError ? err : await handleApiError(err);
+      setError(appError);
       setStructuredTodos(null);
     } finally {
       setLoading(false);
@@ -48,7 +38,16 @@ function App() {
         <button className="button" onClick={handleSubmit} disabled={loading}>
           {loading ? 'Processing...' : 'Submit'}
         </button>
-        {error && <div className="error">{error}</div>}
+        {error && (
+          <div className="error">
+            {error.message}
+            {error.details && (
+              <pre style={{ fontSize: '0.8em', marginTop: '10px' }}>
+                Error details: {JSON.stringify(error.details, null, 2)}
+              </pre>
+            )}
+          </div>
+        )}
         {structuredTodos && (
           <div className="output">
             <h2>Structured Todos</h2>

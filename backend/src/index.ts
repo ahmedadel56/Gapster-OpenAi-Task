@@ -1,13 +1,8 @@
-class FakeBlob {
-  constructor(parts?: any, options?: any) {}
-}
-(globalThis as any).Blob = FakeBlob;
+import { Blob } from 'buffer';
 
-class FakeFormData {
-  constructor() {}
-  append(key: string, value: any) {}
+if (typeof globalThis.Blob === 'undefined') {
+  (globalThis as any).Blob = Blob;
 }
-(globalThis as any).FormData = FakeFormData;
 
 import fetch, { Headers, Request, Response } from 'node-fetch';
 
@@ -29,7 +24,11 @@ dotenv.config();
 const app = express();
 const port = process.env.PORT || 3001;
 
-app.use(cors());
+app.use(
+  cors({
+    origin: 'http://localhost:3000',
+  }),
+);
 app.use(express.json());
 
 app.use('/api', todoRoutes);
